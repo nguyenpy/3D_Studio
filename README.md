@@ -54,6 +54,13 @@ Preview the production build locally:
 npm run preview
 ```
 
+## GitHub Pages deployment
+
+This project deploys through `.github/workflows/deploy-pages.yml`. Push to the
+`main` branch, then enable **Settings → Pages → Source: GitHub Actions** in the
+GitHub repository. The workflow builds the Vite app and publishes `dist/`, so
+the hosted site loads compiled assets instead of trying to load `/src/main.jsx`.
+
 ## Project structure
 
 ```text
